@@ -616,7 +616,7 @@ function cardHTML(p){
   var old = p.antigo && p.antigo > p.preco ? brl(p.antigo) : '&nbsp;';
   return '<article class="card" data-code="' + p.codigo + '">' +
     '<button class="ph" data-open="' + p.codigo + '" aria-label="Ver detalhes de ' + esc(p.nome) + '">' +
-      seal + '<img src="assets/produtos/' + p.codigo + '.jpg" alt="' + esc(p.nome) + '" loading="lazy" decoding="async">' +
+      seal + '<img src="https://sgi.e-boticario.com.br/Paginas/Imagens/Produtos/' + p.codigo + 'GG.jpg" alt="' + esc(p.nome) + '" loading="lazy" decoding="async">' +
     '</button>' +
     '<div class="info">' +
       '<span class="brand">' + esc(p.marca) + '</span>' +
@@ -661,7 +661,7 @@ var MARCAS = [
 document.getElementById("brands").innerHTML = MARCAS.map(function(m){
   var n = PRODUTOS.filter(function(p){return p.marca === m.nome;}).length;
   return '<button class="brand-tile" data-brand-jump="' + esc(m.nome) + '">' +
-    '<img src="assets/produtos/' + m.img + '.jpg" alt="Produtos ' + esc(m.nome) + '" loading="lazy" decoding="async">' +
+    '<img src="https://sgi.e-boticario.com.br/Paginas/Imagens/Produtos/' + m.img + 'GG.jpg" alt="Produtos ' + esc(m.nome) + '" loading="lazy" decoding="async">' +
     '<span class="veil"><span class="bn">' + esc(m.nome) + '</span>' +
     '<span class="bc">' + m.frase + ' · ' + n + ' produtos</span>' +
     '<span class="go">Ver produtos →</span></span></button>';
@@ -674,7 +674,7 @@ arch.innerHTML = HERO.map(function(c,i){
   var off = p.off >= 5 ? '<span class="off">−' + p.off + '%</span>' : '';
   var old = p.antigo && p.antigo > p.preco ? '<s>' + brl(p.antigo) + '</s>' : '';
   return '<div class="slide' + (i===0 ? ' on' : '') + '" role="img" aria-label="' + esc(p.nome) + '">' +
-    '<img src="assets/produtos/' + p.codigo + '.jpg" alt="' + esc(p.nome) + '"' + (i===0 ? ' fetchpriority="high"' : ' loading="lazy"') + '>' +
+    '<img src="https://sgi.e-boticario.com.br/Paginas/Imagens/Produtos/' + p.codigo + 'GG.jpg" alt="' + esc(p.nome) + '"' + (i===0 ? ' fetchpriority="high"' : ' loading="lazy"') + '>' +
     '<span class="slide-tag"><span class="t">' + esc(p.marca) + ' · ' + esc(p.nome) + '</span>' +
     '<span class="p">' + old + brl(p.preco) + off + '</span></span></div>';
 }).join("");
@@ -813,7 +813,7 @@ function abreModal(p){
   sheet.innerHTML =
     '<button class="close" id="modalClose" aria-label="Fechar">' +
       '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M6 6l12 12M18 6 6 18"/></svg></button>' +
-    '<div class="ph">' + seal + '<img src="assets/produtos/' + p.codigo + '.jpg" alt="' + esc(p.nome) + '"></div>' +
+    '<div class="ph">' + seal + '<img src="https://sgi.e-boticario.com.br/Paginas/Imagens/Produtos/' + p.codigo + 'GG.jpg" alt="' + esc(p.nome) + '"></div>' +
     '<div class="body">' +
       '<span class="brand">' + esc(p.marca) + ' · ' + esc(p.categoria) + '</span>' +
       '<h3 id="modalNome">' + esc(p.nome) + '</h3>' +
@@ -878,7 +878,7 @@ function desenhaSacola(){
   box.innerHTML = itens.map(function(i){
     var p = i.p;
     return '<div class="cart-item">' +
-      '<img src="assets/produtos/' + p.codigo + '.jpg" alt="' + esc(p.nome) + '">' +
+      '<img src="https://sgi.e-boticario.com.br/Paginas/Imagens/Produtos/' + p.codigo + 'GG.jpg" alt="' + esc(p.nome) + '">' +
       '<div><span class="brand">' + esc(p.marca) + '</span>' +
       '<div class="nome">' + esc(p.nome) + '</div>' +
       '<span class="cod">Cód. ' + p.codigo + '</span>' +
